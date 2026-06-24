@@ -14,9 +14,9 @@
     "monaco-editor": "^0.22.3"
   },
   "devDependencies": {
-    "webpack": "^5.23.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.5.0",
-    "webpack-dev-server": "^3.11.2",
+    "webpack-dev-server": "^5.2.5",
     "file-loader": "^6.2.0",
     "css-loader": "^5.0.2",
     "style-loader": "^2.0.0",
